@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - saltychart-data:/app/data
+    environment:
+      - NODE_ENV=production
+      - JWT_SECRET=saltychart-dev-secret-change-in-prod
+      - DATABASE_PATH=/app/data/saltychart.db
+    restart: unless-stopped
+
+volumes:
+  saltychart-data:

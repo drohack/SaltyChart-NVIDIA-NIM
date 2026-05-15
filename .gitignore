@@ -1,0 +1,17 @@
+node_modules/
+dist/
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Claude Code
+.claude/settings.local.json
+.claude/projects/
+.claude/backups/
+.claude/file-history/
+.claude/plugins/
+clawgate.log
+*.log
+playwright-report/
+.playwright-mcp/
